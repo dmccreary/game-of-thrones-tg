@@ -19,7 +19,7 @@ nav:
   - License: license.md
   - Contact: contact.md
 
-# edit_uri: 'blob/master/docs'
+# edit_uri: 'blob/main/docs'
 theme:
   name: material
   logo: img/tg-logo-small.png
