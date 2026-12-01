@@ -1,27 +1,29 @@
 site_name: TigerGraph Games of Thrones Demo
-site_url: https://github.com/dmccrearytg/game-of-thrones-tg
 site_description: 'Demo of Game of Thrones Social Network'
 site_author: 'Dan McCreary'
 repo_name: 'GitHub Repo'
-site_url: 'https://dmccrearytg.github.io/game-of-thrones-tg'
-repo_url: 'https://github.com/dmccrearytg/game-of-thrones-tg'
-edit_uri: edit/master/docs/
+site_url: 'https://dmccreary.github.io/game-of-thrones-tg/'
+repo_url: 'https://github.com/dmccreary/game-of-thrones-tg'
+edit_uri: edit/main/docs/
 
 nav:
   - Home: index.md
   - About: about.md
+  - Getting Started: getting-started.md
   - Data Model: data-model.md
   - Sample Data: sample-data.md
   - Load Data: load-data.md
+  - Healthcheck: healthcheck.md
   - Explore Graph: explore-graph.md
   - Sample Queries: sample-queries.md
   - References: references.md
   - License: license.md
   - Contact: contact.md
 
-# edit_uri: 'blob/main/docs'
 theme:
   name: material
+  custom_dir: overrides
+  variant: classic
   logo: img/tg-logo-small.png
   favicon: img/favicon.ico
   include_sidebar: true
@@ -57,3 +59,10 @@ extra:
   textbook_name: TigerGraph Games of Thrones Demo
   textbook_version: "1.0"
   generator: false
+
+# This book is built and deployed with Zensical (see conversion plan at
+# dmccreary/zensical-test). The hook below is MkDocs-only: Zensical never
+# loads `hooks:` entries, so it stays silent under `zensical build` and
+# `mkdocs build --strict` is unaffected. Remove once MkDocs is retired.
+hooks:
+  - hooks/mkdocs_serve_warning.py
